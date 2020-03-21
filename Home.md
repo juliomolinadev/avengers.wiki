@@ -2,6 +2,6 @@
 
 Bienvenido a la wiki de los Avengers
 
-### Instalacion
+### Instalación
 
-[Instalcion](Instalacion)
+[Instalación](Instalación)
